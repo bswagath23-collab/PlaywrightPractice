@@ -1,0 +1,19 @@
+{
+  "name": "playwrightwithtypescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.3.0"
+  },
+  "dependencies": {
+    "@playwright/mcp": "^0.0.36",
+    "csv-parse": "^6.1.0"
+  }
+}
